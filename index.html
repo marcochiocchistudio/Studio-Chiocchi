@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marco Chiocchi – Commercialista e Revisore Legale | Brescia</title>
+  <meta name="description" content="Informazioni e recapiti di Marco Chiocchi, Commercialista e Revisore Legale a Brescia.">
+  <link rel="icon" type="image/png" href="logo-mc.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "#marco-chiocchi",
+        "name": "Marco Chiocchi",
+        "jobTitle": "Commercialista e Revisore Legale",
+        "email": [
+          "mailto:Marco.Chiocchi.studio@gmail.com",
+          "mailto:marco.chiocchi@odcecbrescia.it"
+        ],
+        "telephone": [
+          "+390308034283",
+          "+393404847231"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via Lattanzio Gambara 39",
+          "addressLocality": "Brescia",
+          "addressCountry": "IT"
+        },
+        "worksFor": {
+          "@id": "#studio-marco-chiocchi"
+        }
+      },
+      {
+        "@type": "AccountingService",
+        "@id": "#studio-marco-chiocchi",
+        "name": "Studio Marco Chiocchi",
+        "description": "Commercialista e Revisore Legale a Brescia",
+        "vatID": "IT03389040985",
+        "email": [
+          "mailto:Marco.Chiocchi.studio@gmail.com",
+          "mailto:marco.chiocchi@odcecbrescia.it"
+        ],
+        "telephone": [
+          "+390308034283",
+          "+393404847231"
+        ],
+        "openingHours": "Mo-Fr 09:00-18:00",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via Lattanzio Gambara 39",
+          "addressLocality": "Brescia",
+          "addressCountry": "IT"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Brescia"
+        },
+        "founder": {
+          "@id": "#marco-chiocchi"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --navy: #0D2446;
+      --accent: #2E6B9E;
+      --text: #1E242B;
+      --muted: #5C6773;
+      --bg: #FFFFFF;
+      --bg-soft: #F4F6F9;
+      --border: #D9E1EC;
+      --radius: 10px;
+      --max-w: 980px;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3 {
+      color: var(--navy);
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 76px;
+      padding: 12px 0;
+    }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .brand-lockup:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      height: 36px;
+      width: auto;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 34px;
+      background-color: var(--border);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-weight: 700;
+      font-size: 0.96rem;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+      text-transform: uppercase;
+      line-height: 1.2;
+    }
+
+    .brand-role {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      color: var(--navy);
+      padding: 6px 2px;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Profilo / Intestazione */
+    .hero {
+      padding: 60px 0 56px;
+      background-color: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.4vw, 2.5rem);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.12rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    .hero-lead {
+      font-size: 0.98rem;
+      color: var(--muted);
+      max-width: 500px;
+    }
+
+    /* Card Contatti */
+    .contact-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+    }
+
+    .contact-card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-dl {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .contact-row dt {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    .contact-row dd {
+      font-size: 0.95rem;
+      color: var(--text);
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    /* Sezioni */
+    .section {
+      padding: 56px 0;
+    }
+
+    .section-soft {
+      background-color: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 1.45rem;
+      margin-bottom: 24px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .info-card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .info-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 10px;
+    }
+
+    .info-card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.94rem;
+    }
+
+    .info-list li {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--bg-soft);
+    }
+
+    .info-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .info-label {
+      color: var(--muted);
+    }
+
+    .info-value {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--navy);
+      color: rgba(255, 255, 255, 0.84);
+      padding: 36px 0 30px;
+      font-size: 0.86rem;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      margin-bottom: 18px;
+    }
+
+    .footer-brand {
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      line-height: 1.7;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px 20px;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .site-footer a {
+      color: #FFFFFF;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Responsive: menu sempre visibile e raggiungibile su telefono */
+    @media (max-width: 760px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 12px 0;
+      }
+
+      .nav-links {
+        width: 100%;
+        padding-top: 8px;
+        border-top: 1px solid var(--border);
+        gap: 6px 20px;
+      }
+
+      .hero {
+        padding: 40px 0;
+      }
+
+      .hero-grid,
+      .two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 42px 0;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Marco Chiocchi – Commercialista e Revisore Legale">
+        <img src="logo-mc.png" alt="Logo di Marco Chiocchi" class="brand-mark">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Marco Chiocchi</span>
+          <span class="brand-role">Commercialista e Revisore Legale</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigazione principale">
+        <a href="#profilo">Profilo</a>
+        <a href="#attivita">Attività</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="profilo" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Brescia</span>
+          <h1>Marco Chiocchi</h1>
+          <p class="hero-subtitle">Commercialista e Revisore Legale</p>
+          <p class="hero-lead">
+            Sede professionale a Brescia. Informazioni anagrafiche, qualifiche professionali e recapiti dello studio.
+          </p>
+        </div>
+
+        <aside class="contact-card" aria-label="Contatti">
+          <h2>Contatti</h2>
+          <dl class="contact-dl">
+            <div class="contact-row">
+              <dt>Indirizzo</dt>
+              <dd>Via Lattanzio Gambara 39, Brescia</dd>
+            </div>
+            <div class="contact-row">
+              <dt>Telefono</dt>
+              <dd><a href="tel:+390308034283">030 8034283</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Cellulare</dt>
+              <dd><a href="tel:+393404847231">340 4847231</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>Email</dt>
+              <dd><a href="mailto:Marco.Chiocchi.studio@gmail.com">Marco.Chiocchi.studio@gmail.com</a></dd>
+            </div>
+            <div class="contact-row">
+              <dt>PEC</dt>
+              <dd><a href="mailto:marco.chiocchi@odcecbrescia.it">marco.chiocchi@odcecbrescia.it</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="attivita" class="section">
+      <div class="container">
+        <h2 class="section-title">Attività</h2>
+        <div class="two-col">
+          <article class="info-card">
+            <h3>Commercialista</h3>
+            <p>Iscrizione all'Ordine dei Dottori Commercialisti e degli Esperti Contabili di Brescia: n. 2187 – Sezione A.</p>
+          </article>
+
+          <article class="info-card">
+            <h3>Revisore Legale</h3>
+            <p>Iscrizione al Registro dei Revisori Legali n. 173819, disposta con decreto ministeriale del 15 dicembre 2014, con decorrenza dal 9 gennaio 2015.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contatti" class="section section-soft">
+      <div class="container">
+        <h2 class="section-title">Contatti</h2>
+        <div class="two-col">
+          <div class="info-card">
+            <h3>Recapiti</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Telefono fisso</span>
+                <span class="info-value"><a href="tel:+390308034283">030 8034283</a></span>
+              </li>
+              <li>
+                <span class="info-label">Cellulare</span>
+                <span class="info-value"><a href="tel:+393404847231">340 4847231</a></span>
+              </li>
+              <li>
+                <span class="info-label">Email</span>
+                <span class="info-value"><a href="mailto:Marco.Chiocchi.studio@gmail.com">Marco.Chiocchi.studio@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="info-label">PEC</span>
+                <span class="info-value"><a href="mailto:marco.chiocchi@odcecbrescia.it">marco.chiocchi@odcecbrescia.it</a></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <h3>Sede e dati professionali</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-label">Indirizzo</span>
+                <span class="info-value">Via Lattanzio Gambara 39, Brescia</span>
+              </li>
+              <li>
+                <span class="info-label">Orari di ricevimento</span>
+                <span class="info-value">Lunedì – Venerdì, 9.00 – 18.00</span>
+              </li>
+              <li>
+                <span class="info-label">Partita IVA</span>
+                <span class="info-value">03389040985</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">Marco Chiocchi – Commercialista e Revisore Legale</div>
+        <div class="footer-meta">
+          <span>Via Lattanzio Gambara 39, Brescia</span>
+          <span>P.IVA: 03389040985</span>
+          <span>ODCEC Brescia: n. 2187 – Sez. A</span>
+          <span>Registro Revisori Legali: n. 173819 (D.M. 15/12/2014, decorrenza 09/01/2015)</span>
+          <span>PEC: <a href="mailto:marco.chiocchi@odcecbrescia.it">marco.chiocchi@odcecbrescia.it</a></span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Marco Chiocchi</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
